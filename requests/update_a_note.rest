@@ -1,0 +1,7 @@
+PUT http://localhost:3001/api/notes/69f92b168e6b9282051ac39e
+Content-Type: application/json
+
+{
+  "content": "CSS is hard",
+  "important": true
+}
